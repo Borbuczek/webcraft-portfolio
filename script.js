@@ -2,7 +2,7 @@
   'use strict';
 
   // PODMIEŃ TEN ADRES NA SWÓJ, ZANIM OPUBLIKUJESZ PORTFOLIO.
-  const CONTACT_EMAIL = 'TWOJ-EMAIL@PRZYKLAD.PL';
+  const CONTACT_EMAIL = 'kontakt.webcraft@gmail.com';
 
   const emailLink = document.querySelector('#email-link');
   if (emailLink) {
